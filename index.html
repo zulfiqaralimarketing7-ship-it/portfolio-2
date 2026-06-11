@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zulfiqar Ali — Freelance Web Developer</title>
+  <meta name="description"
+    content="Freelance Web Developer from Pakistan — HTML, CSS, JavaScript, PHP, WordPress, eCommerce" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Move inline color variables to CSS classes to avoid inline styles */
+    .service-icon.c-cyan {
+      --c: #00d4ff;
+    }
+
+    .service-icon.c-violet {
+      --c: #7c3aed;
+    }
+
+    .service-icon.c-teal {
+      --c: #06d6a0;
+    }
+
+    .service-icon.c-amber {
+      --c: #f59e0b;
+    }
+
+    .service-icon.c-red {
+      --c: #ef4444;
+    }
+
+    .service-icon.c-indigo {
+      --c: #a855f7;
+    }
+  </style>
+</head>
+
+<body class="dark">
+
+  <!-- ───────────── NAVBAR ───────────── -->
+  <nav id="navbar">
+    <div class="nav-inner container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-box">
+          <img src="logo.png" alt="Zulfiqar Ali" class="logo-avatar" />
+        </span>
+        Zulfiqar Ali
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+          <svg id="moonIcon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1111.21 3a7 7 0 0010 9.79z" />
+          </svg>
+          <svg id="sunIcon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" style="display:none">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary">Hire Me →</a>
+        <button id="menuToggle" class="icon-btn hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="#home" class="nav-link" onclick="closeDrawer()">Home</a></li>
+        <li><a href="#about" class="nav-link" onclick="closeDrawer()">About</a></li>
+        <li><a href="#services" class="nav-link" onclick="closeDrawer()">Services</a></li>
+        <li><a href="#portfolio" class="nav-link" onclick="closeDrawer()">Portfolio</a></li>
+        <li><a href="#skills" class="nav-link" onclick="closeDrawer()">Skills</a></li>
+        <li><a href="#testimonials" class="nav-link" onclick="closeDrawer()">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link" onclick="closeDrawer()">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ───────────── HERO ───────────── -->
+  <section id="home" class="hero section">
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <div class="badge"><span>✦</span> Hello, I'm</div>
+        <h1 class="hero-name">Zulfiqar Ali</h1>
+        <h2 class="hero-role"><span id="typingText"></span><span class="cursor">|</span></h2>
+        <p class="hero-desc">I build modern websites, eCommerce stores, and business web applications that help brands
+          grow.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary">Hire Me →</a>
+          <a href="#portfolio" class="btn btn-outline">View Projects →</a>
+        </div>
+        <div class="hero-status">
+          <span class="status-dot"></span> Available for freelance projects
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="avatar-ring">
+          <img src="profile.jpeg" alt="Zulfiqar Ali" class="avatar-inner">
+          <div class="ring-glow"></div>
+          </img>
+          <div class="stat-card stat-top">
+            <span class="stat-num">1+</span>
+            <span class="stat-label">Years of Experience</span>
+          </div>
+          <div class="stat-card stat-bottom">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor"
+              stroke-width="2" viewBox="0 0 24 24">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+            </svg>
+            <div>
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- ───────────── ABOUT ───────────── -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label reveal">About Me</div>
+      <h2 class="section-title reveal">I'm a Web Developer</h2>
+
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="code-card glass-card">
+            <div class="code-titlebar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <pre class="code-body"><span class="c-purple">import</span> { Developer } <span class="c-purple">from</span> <span class="c-green">'world'</span>;
+
+<span class="c-blue">const</span> zulfiqar = <span class="c-blue">new</span> Developer();
+zulfiqar.skills = [
+  <span class="c-green">'Html'</span>, <span class="c-green">'CSS'</span>, <span class="c-green">'JavaScript'</span>,<span class="c-green">'PHP'</span>
+  ];
+];
+zulfiqar.drinkCoffee();
+zulfiqar.code();<span class="blink">_</span></pre>
+          </div>
+          <div class="about-badge glass-card">
+            <span class="c-purple fw-bold">1+ Years</span>
+            <span class="text-muted">on Fiverr</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="about-text">Hello! I am a passionate and dedicated Web Developer from Pakistan. I specialize in
+            building custom websites, dynamic web applications, and feature-rich eCommerce stores that deliver excellent
+            user experiences.</p>
+          <p class="about-text">Whether it's creating a brand new portfolio, revamping an old website, or building a
+            complex PHP/MySQL backend system, I write clean, maintainable code that scales.</p>
+
+          <div class="badges-grid">
+            <div class="badge-pill glass-card">🧹 Clean Code</div>
+            <div class="badge-pill glass-card">⚡ Fast Delivery</div>
+            <div class="badge-pill glass-card">🕐 24/7 Support</div>
+            <div class="badge-pill glass-card">🎯 Client Focused</div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#" class="btn btn-outline" download>⬇ Download CV</a>
+            <div class="social-row">
+              <a href="#" class="social-icon glass-card" title="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.268 2.75 1.026A9.578 9.578 0 0112 6.836a9.59 9.59 0 012.504.337c1.909-1.294 2.747-1.026 2.747-1.026.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+                </svg>
+              </a>
+              <a href="#" class="social-icon glass-card" title="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </a>
+              <a href="#" class="social-icon glass-card" title="Fiverr">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M23.004 15.588a.995.995 0 10-1.99 0c0 .001 0 0 0 0-.005 1.415-1.518 2.571-2.933 2.566H16.01V9.005h3.07a.995.995 0 100-1.99H16.01V5.417a.9.9 0 01.9-.9h1.228a.995.995 0 100-1.99h-1.228A2.894 2.894 0 0014.02 5.42v1.597h-1.892V5.417a.9.9 0 01.9-.9H14.26a.995.995 0 100-1.99h-1.232A2.894 2.894 0 0010.04 5.42v1.597H8.534a.995.995 0 100 1.99h1.506v9.149H3.922a.995.995 0 100 1.99h17.162c2.714.005 4.924-2.196 4.92-4.558z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── SERVICES ───────────── -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-label reveal">What I Do</div>
+      <h2 class="section-title reveal">My Services</h2>
+
+      <div class="services-grid">
+        <div class="service-card glass-card reveal">
+          <div class="service-icon" style="--c:#00d4ff">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <line x1="8" y1="21" x2="16" y2="21" />
+              <line x1="12" y1="17" x2="12" y2="21" />
+            </svg>
+          </div>
+          <h3>Website Design</h3>
+          <p>Beautiful, responsive websites tailored to your brand identity.</p>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon" style="--c:#7c3aed">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6" />
+            </svg>
+          </div>
+          <h3>eCommerce Store</h3>
+          <p>Full-featured online stores with payment integration & product management.</p>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon" style="--c:#06d6a0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </div>
+          <h3>Portfolio Website</h3>
+          <p>Stunning personal portfolios to showcase your work and attract clients.</p>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon" style="--c:#f59e0b">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+            </svg>
+          </div>
+          <h3>PHP / MySQL App</h3>
+          <p>Custom backend systems and web apps with robust database architecture.</p>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon" style="--c:#ef4444">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <path
+                d="M22.65 14.39L12 22.13 1.35 14.39a.84.84 0 01-.3-.94l1.22-3.78 2.44-7.51A.42.42 0 014.82 2a.43.43 0 01.58 0 .42.42 0 01.11.18l2.44 7.49h8.1l2.44-7.51A.42.42 0 0118.58 2a.43.43 0 01.58 0 .42.42 0 01.11.18l2.44 7.51L23 13.45a.84.84 0 01-.35.94z" />
+            </svg>
+          </div>
+          <h3>Landing Page</h3>
+          <p>High-converting landing pages optimized for leads and sales.</p>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon" style="--c:#a855f7">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <polyline points="1 4 1 10 7 10" />
+              <path d="M3.51 15a9 9 0 102.13-9.36L1 10" />
+            </svg>
+          </div>
+          <h3>Website Redesign</h3>
+          <p>Modernize your existing website with a fresh, modern look and feel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── PORTFOLIO ───────────── -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="section-label reveal">My Work</div>
+      <div class="portfolio-header reveal">
+        <h2 class="section-title">My Recent Projects</h2>
+        <a href="#" class="text-link">View All Projects →</a>
+      </div>
+
+      <div class="filter-btns reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="html">HTML/CSS</button>
+        <button class="filter-btn" data-filter="php">PHP</button>
+        <button class="filter-btn" data-filter="wordpress">WordPress</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card glass-card reveal" data-category="php html">
+          <div class="project-header" style="background: linear-gradient(135deg,#00d4ff,#7c3aed)">
+            <img src="swiftcart.png" alt="Project Screenshot" class="project-screenshot">
+          </div>
+          <div class="project-body">
+            <h3>SwiftCart eCommerce</h3>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">PHP</span>
+            </div>
+          </div>
+          <a href="#" class="project-link">↗</a>
+        </div>
+
+        <div class="project-card glass-card reveal" data-category="php html">
+          <div class="project-header" style="background: linear-gradient(135deg,#7c3aed,#ef4444)">
+            <img src="resume.png" alt="Project Screenshot" class="project-screenshot">
+          </div>
+          <div class="project-body">
+            <h3>AI Resume Builder</h3>
+            <div class="project-tags">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <a href="#" class="project-link">↗</a>
+        </div>
+
+        <div class="project-card glass-card reveal" data-category="wordpress">
+          <div class="project-header" style="background: linear-gradient(135deg,#06d6a0,#00d4ff)">
+            <img src="coupon ai.png" alt="Project Screenshot" class="project-screenshot">
+          </div>
+          <div class="project-body">
+            <h3>Coupon Affiliate Website</h3>
+            <div class="project-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">Affiliate</span>
+              <span class="tag">SEO</span>
+            </div>
+          </div>
+          <a href="#" class="project-link">↗</a>
+        </div>
+
+        <div class="project-card glass-card reveal" data-category="html">
+          <div class="project-header" style="background: linear-gradient(135deg,#f59e0b,#ef4444)">
+            <img src="real-estate.png" alt="Project Screenshot" class="project-screenshot">
+          </div>
+          <div class="project-body">
+            <h3>Real Estate Website</h3>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <a href="#" class="project-link">↗</a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ───────────── SKILLS ───────────── -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-label reveal">Expertise</div>
+      <h2 class="section-title reveal">My Skills</h2>
+
+      <div class="skills-grid">
+        <!-- Left: Progress bars -->
+        <div class="skills-bars reveal">
+          <h3 class="sub-heading">Technical Skills</h3>
+
+          <div class="skill-item">
+            <div class="skill-meta"><span>HTML</span><span>95%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>CSS</span><span>90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>JavaScript</span><span>85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>PHP</span><span>85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>MySQL</span><span>80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Bootstrap</span><span>90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>GitHub</span><span>80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Why Choose Me -->
+        <div class="skills-why reveal">
+          <h3 class="sub-heading">Why Choose Me</h3>
+
+          <div class="why-item glass-card">
+            <div class="why-check">✓</div>
+            <div>
+              <strong>Clean & Efficient Code</strong>
+              <p>Well-structured, readable code that's easy to maintain.</p>
+            </div>
+          </div>
+          <div class="why-item glass-card">
+            <div class="why-check">✓</div>
+            <div>
+              <strong>100% Responsive</strong>
+              <p>Pixel-perfect layouts on every device and screen size.</p>
+            </div>
+          </div>
+          <div class="why-item glass-card">
+            <div class="why-check">✓</div>
+            <div>
+              <strong>Fast Loading</strong>
+              <p>Optimized assets and code for lightning fast performance.</p>
+            </div>
+          </div>
+          <div class="why-item glass-card">
+            <div class="why-check">✓</div>
+            <div>
+              <strong>Modern UI/UX</strong>
+              <p>Beautiful, intuitive interfaces that users love.</p>
+            </div>
+          </div>
+          <div class="why-item glass-card">
+            <div class="why-check">✓</div>
+            <div>
+              <strong>On-time Delivery</strong>
+              <p>Projects delivered on schedule, every time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── TESTIMONIALS ───────────── -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-label reveal">Client Reviews</div>
+      <h2 class="section-title reveal">What Clients Say</h2>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card glass-card reveal">
+          <div class="quote-mark">"</div>
+          <p class="review-text">Excellent work! He understood my requirements perfectly and delivered a modern, fast
+            and responsive website. Highly recommended!</p>
+          <div class="stars">★★★★★</div>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="--bg:#7c3aed">AR</div>
+            <div>
+              <strong>Ahmed Raza</strong>
+              <span>Business Owner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card glass-card reveal">
+          <div class="quote-mark">"</div>
+          <p class="review-text">Very professional and skilled developer. He delivered the project on time and gave
+            beyond my expectations. Will definitely hire again!</p>
+          <div class="stars">★★★★★</div>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="--bg:#00d4ff">UK</div>
+            <div>
+              <strong>Usman Khan</strong>
+              <span>Entrepreneur</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── CONTACT / FOOTER ───────────── -->
+  <footer id="contact" class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <p class="section-label">Let's Work Together</p>
+          <h2 class="section-title">Have a project in mind?</h2>
+          <a href="https://wa.me/923032436489" class="btn btn-whatsapp" target="_blank" rel="noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5 -.669 -.51 -.173 -.008 -.371 -.01 -.57 -.01 -.198 0 -.52 .074 -.792 .372 -.272 .297 -1.04 1.016 -1.04 2.479 0 1.462 1.065 2.875 1.２１３ ３．０７４ .１４９ .１９８ ２．０９６ ３．２ ５．０７７ ４．４８７ .７０９ .３０６ １．２６２ .４８９ １．６９４ .６２５ .７１２ .２２７ １．３６ .１９５ １．８７１ .１１８ .５７１ -.０８５ １．７５８ -.７１９ ２．００６ -１．４１３ .２４８ -.６９４ .２４８ -１．２８９ .１７３ -１．４１３ -.０７４ -.１２４ -.２７２ -.₁９８ -.５７ -." />
+            </svg>
+            Contact me on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-right reveal">
+          <div class="contact-items">
+            <div class="contact-item glass-card">
+              <div class="contact-icon c-blue">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor"
+                  stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-label">Email</p>
+                <a href="mailto:zulfiqaralimarketing7@gmail.com">zulfiqaralimarketing7@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item glass-card">
+              <div class="contact-icon c-purple">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor"
+                  stroke-width="2" viewBox="0 0 24 24">
+                  <path
+                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.02 2.22 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14z" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-label">Phone</p>
+                <a href="tel:+921234567890">+92 3032436489</a>
+              </div>
+            </div>
+
+            <div class="contact-item glass-card">
+              <div class="contact-icon c-blue">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor"
+                  stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-label">Location</p>
+                <span>Karachi, Pakistan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-row mt-24">
+            <a href="https://github.com/zulfiqaralimarketing7-ship-it" class="social-icon glass-card" title="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.268 2.75 1.026A9.578 9.578 0 0112 6.836a9.59 9.59 0 012.504.337c1.909-1.294 2.747-1.026 2.747-1.026.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/zulfiqar-ali-1167051ba?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-icon glass-card" title="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/share/14jswNFRYHs/" class="social-icon glass-card" title="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M23.004 15.588a.995.995 0 10-1.99 0c0 .001 0 0 0 0-.005 1.415-1.518 2.571-2.933 2.566H16.01V9.005h3.07a.995.995 0 100-1.99H16.01V5.417a.9.9 0 01.9-.9h1.228a.995.995 0 100-1.99h-1.228A2.894 2.894 0 0014.02 5.42v1.597h-1.892V5.417a.9.9 0 01.9-.9H14.26a.995.995 0 100-1.99h-1.232A2.894 2.894 0 0010.04 5.42v1.597H8.534a.995.995 0 100 1.99h1.506v9.149H3.922a.995.995 0 100 1.99h17.162c2.714.005 4.924-2.196 4.92-4.558z" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/i_m_zulfiqarali?igsh=MWZrOWYzbmZ4aXI0OQ==&utm_medium=copy_link" class="social-icon glass-card" title="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Zulfiqar Ali. All rights reserved.</p>
+        <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="back-top">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top floating btn -->
+  <button id="backToTop" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
