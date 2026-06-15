@@ -64,7 +64,7 @@ const observerNav = new IntersectionObserver((entries) => {
 sections.forEach(s => observerNav.observe(s));
 
 // ── Typing animation ──
-const roles  = ["Freelance Web Developer", "PHP Developer", "eCommerce Expert", "UI/UX Enthusiast"];
+const roles  = ["Freelance Web Developer", "PHP Developer", "E-Commerce Expert", "UI/UX Enthusiast"];
 let rIndex   = 0;
 let cIndex   = 0;
 let deleting = false;
